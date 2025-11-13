@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>README Generator</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="container">
+    <h1>README Generator</h1>
+
+    <label>Project Title</label>
+    <input type="text" id="title" placeholder="Enter your Project name">
+
+    <label>Description</label>
+    <textarea id="description" rows="3" placeholder="Enter your project description"></textarea>
+
+    <label>Installation</label>
+    <textarea id="installation" rows="3" placeholder="To install steps"></textarea>
+
+    <label>Usage</label>
+    <textarea id="usage" rows="3" placeholder="How to use your project..."></textarea>
+
+    <label>License</label>
+    <select id="license">
+      <option value="MIT">MIT</option>
+      <option value="Apache 2.0">Apache</option>
+      <option value="GPL v3">GPL</option>
+      <option value="BSD 3-Clause">BSD 3-Clause</option>
+    </select>
+
+    <label>GitHub Username</label>
+    <input type="text" id="username" placeholder="Enter your github username"/>
+
+    <label>Email</label>
+    <input type="email" id="email" placeholder="Enter your email"/>
+
+    <button onclick="generateReadme()">Generate README</button>
+
+    <div class="output" id="output" style="display:none;"></div>
+    <button id="copyBtn" class="copy-btn" style="display:none;">Copy to Clipboard</button>
+  </div>
+</body>
+</html>
